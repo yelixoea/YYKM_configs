@@ -1,5 +1,5 @@
 module.exports = {
-  content: ["./index.html"],
+  content: ["./index.html", "./js/**/*.js"],
   safelist: [
     {
       pattern: /^alert-(info|error)$/,

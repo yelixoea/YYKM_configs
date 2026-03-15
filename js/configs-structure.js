@@ -60,7 +60,7 @@ const configsStructure = [
               key: 'uri',
               label: 'channelSourceUri',
               type: 'uri',
-              specParams: ['cache-time', 'ua', 'vp-ua'],
+              specParams: ['cache-time', 'ua', 'vp-ua', 'proxy', 'vp-proxy'],
             },
             {
               key: 'epgUriList',
