@@ -1,0 +1,16 @@
+{
+	"scripts": {
+		"dev": "postcss input.css -o css/index.css --watch",
+		"build": "postcss input.css -o css/index.css --env production",
+		"serve": "http-server"
+	},
+	"devDependencies": {
+		"autoprefixer": "^10.4.21",
+		"cssnano": "^7.1.1",
+		"daisyui": "3.9.4",
+		"http-server": "^14.1.1",
+		"postcss": "^8.5.6",
+		"postcss-cli": "^11.0.1",
+		"tailwindcss": "3"
+	}
+}
