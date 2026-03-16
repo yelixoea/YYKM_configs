@@ -1,11 +1,19 @@
 const messageToast = document.getElementById('messageToast');
 
 function showMessage(text, type = 'info', params = {}) {
-  const alertEl = document.createElement('div');
-  alertEl.className = `alert alert-${type} shadow-lg whitespace-normal break-words max-w-md w-fit gap-0`;
-  alertEl.innerHTML = `<span data-i18n="${text}">${t(text, params)}</span>`;
-  messageToast.appendChild(alertEl);
+  const messageEl = document.createElement('div');
+  messageEl.className = 'bg-black/70 text-white px-8 py-4 rounded-lg shadow-lg whitespace-normal break-words max-w-sm w-fit';
+  if (type === 'error') {
+    messageEl.classList.add('bg-red-500');
+  }
+  messageEl.textContent = t(text, params);
+  messageToast.appendChild(messageEl);
+
+  let timeout = 1500;
+  if (type === 'error') {
+    timeout = 3000;
+  }
   setTimeout(() => {
-    alertEl.remove();
-  }, 3000);
+    messageEl.remove();
+  }, timeout);
 }
