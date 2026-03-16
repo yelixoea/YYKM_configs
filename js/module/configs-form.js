@@ -168,7 +168,7 @@ function renderObject(container, properties, value, onValuesChanged) {
   container.innerHTML = '';
 
   const div = document.createElement('div');
-  div.className = 'p-2 border-l-4 border-base-content/20'
+  div.className = 'px-2 border-l-4 border-base-content/20'
   container.appendChild(div);
 
   properties.forEach(prop => {

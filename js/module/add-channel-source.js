@@ -3,9 +3,13 @@ const channelSourceUriInput = document.getElementById('channelSourceUriInput');
 const channelSourceFileInput = document.getElementById('channelSourceFileInput');
 const channelSourceCacheTimeInput = document.getElementById('channelSourceCacheTimeInput');
 const channelSourceEpgUriInput = document.getElementById('channelSourceEpgUriInput');
-const channelSourcePullUaInput = document.getElementById('channelSourcePullUaInput');
+const channelSourceUaInput = document.getElementById('channelSourceUaInput');
 const channelSourceVideoPlayerUaInput = document.getElementById('channelSourceVideoPlayerUaInput');
+const channelSourceProxyInput = document.getElementById('channelSourceProxyInput');
+const channelSourceVideoPlayerProxyInput = document.getElementById('channelSourceVideoPlayerProxyInput');
 const addChannelSourceBtn = document.getElementById('addChannelSourceBtn');
+const addChannelSourceAdvancedSettings = document.getElementById('addChannelSourceAdvancedSettings');
+const addChannelSourceAdvancedSettingsToggle = document.getElementById('addChannelSourceAdvancedSettingsToggle');
 
 function initAddChannelSource() {
   addChannelSourceBtn.addEventListener('click', async () => {
@@ -13,8 +17,10 @@ function initAddChannelSource() {
     const uri = channelSourceUriInput.value.trim();
     const cacheTime = parseInt(channelSourceCacheTimeInput.value) ?? 6;
     const epgUri = channelSourceEpgUriInput.value.trim();
-    const pullUa = channelSourcePullUaInput.value.trim();
+    const ua = channelSourceUaInput.value.trim();
     const videoPlayerUa = channelSourceVideoPlayerUaInput.value.trim();
+    const proxy = channelSourceProxyInput.value.trim();
+    const videoPlayerProxy = channelSourceVideoPlayerProxyInput.value.trim();
 
     if (!name) {
       let i = globalConfigs.channelSourceList ? globalConfigs.channelSourceList.length + 1 : 1;
@@ -42,12 +48,20 @@ function initAddChannelSource() {
       specParams['cache-time'] = cacheTime;
     }
 
-    if (pullUa) {
-      specParams['ua'] = pullUa;
+    if (ua) {
+      specParams['ua'] = ua;
     }
 
     if (videoPlayerUa) {
       specParams['vp-ua'] = videoPlayerUa;
+    }
+
+    if (proxy) {
+      specParams['proxy'] = proxy;
+    }
+
+    if (videoPlayerProxy) {
+      specParams['vp-proxy'] = videoPlayerProxy;
     }
 
     const fullUri = buildUriSpec(uri, specParams);
@@ -101,6 +115,10 @@ function initAddChannelSource() {
         channelSourceFileInput.value = '';
       }
     }
+  });
+
+  addChannelSourceAdvancedSettingsToggle.addEventListener('click', () => {
+    addChannelSourceAdvancedSettings.classList.toggle('hidden');
   });
 }
 

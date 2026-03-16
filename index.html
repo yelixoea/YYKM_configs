@@ -45,7 +45,6 @@
     }
 
     .form-control {
-      display: flex;
       flex-direction: column;
       padding: 0.5rem;
       border-radius: 0.5rem;
@@ -90,6 +89,10 @@
       line-height: 1rem;
       --tw-text-opacity: 1;
       color: hsl(var(--bc) / var(--tw-text-opacity));
+    }
+
+    .card-body {
+      gap: 0;
     }
   </style>
 </head>
@@ -202,8 +205,8 @@
           </div>
 
           <div class="form-control">
-            <label class="title" data-i18n="channelSourceCacheTime"></label>
-            <label class="desc" data-i18n="channelSourceCacheTimeDesc"></label>
+            <label class="title" data-i18n="specParam_cache-time"></label>
+            <label class="desc" data-i18n="specParam_cache-timeDesc"></label>
             <input class="input input-bordered w-full" id="channelSourceCacheTimeInput" placeholder="" type="number"
               value="6" />
           </div>
@@ -214,18 +217,36 @@
             <input class="input input-bordered w-full" id="channelSourceEpgUriInput" placeholder="" type="text" />
           </div>
 
-          <div class="form-control">
-            <label class="title" data-i18n="channelSourcePullUa"></label>
-            <label class="desc" data-i18n="channelSourcePullUaDesc"></label>
-            <input class="input input-bordered w-full" id="channelSourcePullUaInput" placeholder="" type="text" />
+          <div class="hidden" id="addChannelSourceAdvancedSettings">
+            <div class="form-control">
+              <label class="title" data-i18n="specParam_ua"></label>
+              <label class="desc" data-i18n="specParam_uaDesc"></label>
+              <input class="input input-bordered w-full" id="channelSourceUaInput" placeholder="" type="text" />
+            </div>
+
+            <div class="form-control">
+              <label class="title" data-i18n="specParam_vp-ua"></label>
+              <label class="desc" data-i18n="specParam_vp-uaDesc"></label>
+              <input class="input input-bordered w-full" id="channelSourceVideoPlayerUaInput" placeholder=""
+                type="text" />
+            </div>
+
+            <div class="form-control">
+              <label class="title" data-i18n="specParam_proxy"></label>
+              <label class="desc" data-i18n="specParam_proxyDesc"></label>
+              <input class="input input-bordered w-full" id="channelSourceProxyInput" placeholder="" type="text" />
+            </div>
+
+            <div class="form-control">
+              <label class="title" data-i18n="specParam_vp-proxy"></label>
+              <label class="desc" data-i18n="specParam_vp-proxyDesc"></label>
+              <input class="input input-bordered w-full" id="channelSourceVideoPlayerProxyInput" placeholder=""
+                type="text" />
+            </div>
           </div>
 
-          <div class="form-control">
-            <label class="title" data-i18n="channelSourceVideoPlayerUa"></label>
-            <label class="desc" data-i18n="channelSourceVideoPlayerUaDesc"></label>
-            <input class="input input-bordered w-full" id="channelSourceVideoPlayerUaInput" placeholder=""
-              type="text" />
-          </div>
+          <div class="text-sm text-gray-500 cursor-pointer hover:text-gray-700"
+            id="addChannelSourceAdvancedSettingsToggle" data-i18n="addChannelSourceAdvancedSettingsToggle"></div>
 
           <div class="card-actions justify-end">
             <button class="btn btn-neutral" data-i18n="addChannelSource" id="addChannelSourceBtn"></button>
