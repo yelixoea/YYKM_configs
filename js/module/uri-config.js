@@ -2,16 +2,16 @@ const uriConfigModal = document.getElementById('uriConfigModal');
 const uriConfigRawUriInput = document.getElementById('uriConfigRawUriInput');
 const uriConfigContent = document.getElementById('uriConfigContent');
 const uriConfigConfirmBtn = document.getElementById('uriConfigConfirmBtn');
+const uriConfigCancelBtn = document.getElementById('uriConfigCancelBtn');
+let uriConfigOnUriChanged = null;
+let uriConfigParams = {};
 
 function showUriConfig(specParams, uri, onUriChanged) {
   const { raw, params } = parseUriSpec(uri);
+  uriConfigParams = params;
+  uriConfigOnUriChanged = onUriChanged;
 
   uriConfigModal.classList.remove('hidden');
-  uriConfigConfirmBtn.addEventListener('click', () => {
-    const newUri = buildUriSpec(uriConfigRawUriInput.value.trim(), params);
-    onUriChanged(newUri);
-    uriConfigModal.classList.add('hidden');
-  });
 
   uriConfigRawUriInput.value = raw || '';
   uriConfigContent.innerHTML = '';
@@ -46,9 +46,16 @@ function showUriConfig(specParams, uri, onUriChanged) {
 }
 
 function initUriConfig() {
-  const closeBtn = uriConfigModal.querySelector('.btn-ghost');
-  closeBtn.addEventListener('click', () => {
+  uriConfigConfirmBtn.addEventListener('click', () => {
+    const newUri = buildUriSpec(uriConfigRawUriInput.value.trim(), uriConfigParams);
+    uriConfigOnUriChanged(newUri);
     uriConfigModal.classList.add('hidden');
+  });
+
+  uriConfigCancelBtn.addEventListener('click', () => {
+    uriConfigModal.classList.add('hidden');
+    uriConfigOnUriChanged = null;
+    uriConfigParams = {};
   });
 }
 
