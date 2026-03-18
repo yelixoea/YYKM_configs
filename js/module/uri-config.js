@@ -43,6 +43,8 @@ function showUriConfig(specParams, uri, onUriChanged) {
     });
     paramDiv.appendChild(input);
   });
+
+  document.body.style.overflow = 'hidden';
 }
 
 function initUriConfig() {
@@ -56,6 +58,7 @@ function initUriConfig() {
     uriConfigModal.classList.add('hidden');
     uriConfigOnUriChanged = null;
     uriConfigParams = {};
+    document.body.style.overflow = '';
   });
 }
 
