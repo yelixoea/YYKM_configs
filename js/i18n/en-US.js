@@ -4,6 +4,7 @@ translations['en-US'] = {
   'loading': 'Loading...',
   'addItem': 'Add',
   'serverUnreachable': 'Unable to connect to the application. Please ensure the application is running and the network connection is normal, or try discovering devices.',
+  'documentation': 'Documentation',
 
   'json': 'JSON',
   'jsonDesc': 'Display the current application configuration data in JSON format for easy viewing and copying.',

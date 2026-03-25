@@ -1,6 +1,8 @@
 const menuItems = document.querySelectorAll('.menu a');
 
 function selectMenu(key) {
+  if(!key) return;
+
   document.querySelector('.dropdown-content').style.visibility = 'hidden';
   setTimeout(() => {
     document.querySelector('.dropdown-content').style.visibility = '';

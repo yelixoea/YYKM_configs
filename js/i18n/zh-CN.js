@@ -4,6 +4,7 @@ translations['zh-CN'] = {
   'loading': '加载中...',
   'addItem': '添加',
   'serverUnreachable': '无法连接到应用，请确保应用正在运行并且网络连接正常，或者尝试查找发现设备。',
+  'documentation': '文档',
 
   'json': 'JSON',
   'jsonDesc': '以 JSON 格式显示当前的应用配置数据，便于查看和复制。',
