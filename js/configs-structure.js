@@ -434,6 +434,12 @@ const configsStructure = [
               type: 'number',
               default: 1,
             },
+            {
+              key: 'speed',
+              label: 'videoPlayerSpeed',
+              type: 'number',
+              default: 1,
+            },
           ],
         },
       },

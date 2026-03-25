@@ -186,6 +186,8 @@ translations['zh-CN'] = {
   'videoPlayerRotationDesc': '选择视频的旋转角度，某些视频可能需要旋转才能正确显示。',
   'videoPlayerVolume': '音量',
   'videoPlayerVolumeDesc': '设置视频的默认音量，范围为0-1.0。',
+  'videoPlayerSpeed': '播放速度',
+  'videoPlayerSpeedDesc': '设置视频的默认播放速度。',
   'videoPlayerCompatible': '兼容模式',
   'videoPlayerCompatibleDesc': '启用后将自动调整播放器的设置以提升兼容性，可能会影响性能和体验。',
 

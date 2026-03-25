@@ -186,6 +186,8 @@ translations['en-US'] = {
   'videoPlayerRotationDesc': 'Select the rotation angle for videos. Some videos may require rotation to display correctly.',
   'videoPlayerVolume': 'Volume',
   'videoPlayerVolumeDesc': 'Set the default volume for videos, ranging from 0 to 1.0.',
+  'videoPlayerSpeed': 'Playback Speed',
+  'videoPlayerSpeedDesc': 'Set the default playback speed for videos.',
   'videoPlayerCompatible': 'Compatible Mode',
   'videoPlayerCompatibleDesc': 'After enabling, the player\'s settings will be automatically adjusted to improve compatibility, which may affect performance and experience.',
 
