@@ -38,20 +38,6 @@ translations['en-US'] = {
   'downloadLogsDesc': 'Download the log files of the application for troubleshooting purposes.',
   'downloadLogsSuccess': 'Log files downloaded successfully',
 
-  'api': 'API',
-  'apiDocument': 'API Document',
-  'apiDocumentDesc': 'View the API interface documentation provided by the application to understand how to interact with the application.',
-  'apiGetAllConfigs': 'Get all configs, returns a JSON object of all configs.',
-  'apiUpdateAllConfigs': 'Update all configs, accepts a JSON object as the request body.',
-  'apiGetOrUpdateConfig': 'Get or update the value of a specific config.',
-  'apiPushArg': 'Push argument to the application, with the content in the request body.',
-  'apiDownloadLogs': 'Download log files.',
-  'apiGetSyncData': 'Get sync data, returns the current sync data JSON object.',
-  'apiUploadFile': 'Upload file, accepts multipart/form-data format file upload.',
-  'apiUploadApk': 'Upload APK file, accepts multipart/form-data format APK file upload. After a successful upload, the APK file will be automatically installed. Please ensure that the uploaded file is a legitimate APK file to avoid security risks.',
-  'apiGetServices': 'Get the list of services, returns the currently available services.',
-  'apiRegisterService': 'Register a service, JSON request body: { "name": service name, "port": service port, "description": optional service description }.',
-
   'services': 'Services',
   'servicesDesc': 'View the list of currently available services, supported by the startup program.',
   'openService': 'Open Service',
@@ -130,6 +116,9 @@ translations['en-US'] = {
   'channelFavoriteShowAllSourceDesc': 'When enabled, "My Favorites" will display favorite channels from all subscription sources. When disabled, it will only show favorite channels from the current subscription source.',
   'channelLineCountShow': 'Show Line Count',
   'channelLineCountShowDesc': 'Display the number of lines for each channel in the channel list.',
+
+  'epgProgrammePlaceholderEnable': 'Enable Virtual EPG',
+  'epgProgrammePlaceholderEnableDesc': 'When enabled, a virtual EPG will be displayed when there is no EPG data, showing time slots throughout the day and some default titles.',
 
   'ui': 'Interface',
   'uiNetworkSpeedShow': 'Show Network Speed',

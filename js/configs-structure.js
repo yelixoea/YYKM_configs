@@ -123,6 +123,11 @@ const configsStructure = [
         type: 'toggle',
       },
       {
+        key: 'epgProgrammePlaceholderEnable',
+        label: 'epgProgrammePlaceholderEnable',
+        type: 'toggle',
+      },
+      {
         key: 'channelAliasList',
         label: 'channelAliasList',
         type: 'array',

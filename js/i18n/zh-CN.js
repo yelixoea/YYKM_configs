@@ -38,20 +38,6 @@ translations['zh-CN'] = {
   'downloadLogsDesc': '下载应用的日志文件，便于排查问题。',
   'downloadLogsSuccess': '日志文件下载成功',
 
-  'api': 'API',
-  'apiDocument': 'API 文档',
-  'apiDocumentDesc': '查看应用提供的 API 接口文档，了解如何与应用进行交互。',
-  'apiGetAllConfigs': '获取所有配置，返回所有配置的 JSON 对象。',
-  'apiUpdateAllConfigs': '更新所有配置，接受一个 JSON 对象作为请求体。',
-  'apiGetOrUpdateConfig': '获取或更新指定配置的值。',
-  'apiPushArg': '推送参数到应用，推送内容位于请求体中。',
-  'apiDownloadLogs': '下载日志文件。',
-  'apiGetSyncData': '获取同步数据，返回当前的同步数据 JSON 对象。',
-  'apiUploadFile': '上传文件，接受 multipart/form-data 格式的文件上传。',
-  'apiUploadApk': '上传 APK 文件，接受 multipart/form-data 格式的 APK 文件上传。上传成功后将自动安装该 APK 文件。请确保上传的文件为合法的 APK 文件，以免造成安全风险。',
-  'apiGetServices': '获取服务列表，返回当前可用的服务列表。',
-  'apiRegisterService': '注册服务，JSON请求体：{ "name": 服务名称, "port": 服务端口, "description": 可选服务描述 }。',
-
   'services': '服务',
   'servicesDesc': '查看当前可用的服务列表，由启动程序提供支持。',
   'openService': '打开服务',
@@ -130,6 +116,9 @@ translations['zh-CN'] = {
   'channelFavoriteShowAllSourceDesc': '启用后“我的收藏”将显示所有订阅源中的收藏频道，禁用后仅显示当前订阅源的收藏频道。',
   'channelLineCountShow': '显示线路数量',
   'channelLineCountShowDesc': '在频道列表中显示每个频道的线路数量。',
+
+  'epgProgrammePlaceholderEnable': '启用虚拟节目单',
+  'epgProgrammePlaceholderEnableDesc': '启用后在没有节目单数据时将显示一个虚拟节目单，展示一天内的时间段和一些默认标题。',
 
   'ui': '界面',
   'uiNetworkSpeedShow': '显示网速',
